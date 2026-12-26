@@ -1,0 +1,3 @@
+# HairManager MVP
+
+Starter SaaS coiffure avec Next.js + TypeScript + Tailwind et Supabase. Le code complet du starter est téléchargeable depuis le chat sous HairManager_MVP.zip. Setup: npm install, copier .env.example en .env.local, appliquer supabase/migrations/001_init.sql, npm run dev. Rôles client/coiffeur/admin, réservation et dashboards en base de départ. À configurer et tester avant production.
